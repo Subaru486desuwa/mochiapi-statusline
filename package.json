@@ -1,7 +1,7 @@
 {
   "name": "mochiapi-statusline",
   "version": "0.3.0",
-  "description": "Claude Code status line for MochiAPI users \u2014 account balance, today's spend, model, context, and git in your terminal",
+  "description": "Claude Code status line for MochiAPI users — account balance, today's spend, model, context, and git in your terminal",
   "module": "src/mochiapi-statusline.ts",
   "type": "module",
   "bin": {
@@ -58,7 +58,7 @@
     "terminal"
   ],
   "author": "",
-  "license": "MIT",
+  "license": "(MIT AND LicenseRef-MITNC-1.0)",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/Subaru486desuwa/mochiapi-statusline.git"

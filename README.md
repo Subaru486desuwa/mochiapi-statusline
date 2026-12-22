@@ -179,4 +179,4 @@ echo '{"session_id":"test","model":{"id":"claude-sonnet-4-6","display_name":"Son
 
 ## License
 
-MIT — 见 [LICENSE](LICENSE) 和 [NOTICE](NOTICE)。
+上游 `ccstatusline` 及其衍生部分继续按 [MIT](LICENSE)（© 2025 Matthew Breedlove）授权，详见 [NOTICE](NOTICE)。Subaru486desuwa 的原创贡献另外以 [MITNC-1.0](LICENSE-MITNC) 提供；这不是 OSI 的 MIT 许可证，MIT 已授予的许可继续有效。上游及第三方贡献没有被重新许可；再分发时分别保留各部分适用的声明，详见[许可范围](LICENSE-SCOPE.md)。
